@@ -155,6 +155,107 @@ namespace Book_Store_API.Migrations
                     b.HasIndex("CategoryId");
 
                     b.ToTable("Books");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Author = "Robert T. Kiyosaki",
+                            CategoryId = 1,
+                            Description = "What the rich teach their kids about money.",
+                            ImageUrl = "images/book1.png",
+                            IsBestSeller = true,
+                            IsRecommended = true,
+                            OldPrice = 45m,
+                            Price = 30m,
+                            Rating = 4.2000000000000002,
+                            ReviewsCount = 180,
+                            Stock = 4,
+                            Title = "Rich Dad Poor Dad",
+                            Year = 1997
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Author = "Morgan Housel",
+                            CategoryId = 1,
+                            Description = "Timeless lessons on wealth and happiness.",
+                            ImageUrl = "images/book2.png",
+                            IsBestSeller = true,
+                            IsRecommended = false,
+                            Price = 25m,
+                            Rating = 4.5999999999999996,
+                            ReviewsCount = 310,
+                            Stock = 20,
+                            Title = "The Psychology of Money",
+                            Year = 2020
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Author = "E. B. White",
+                            CategoryId = 2,
+                            Description = "A pig, a spider and a friendship.",
+                            ImageUrl = "images/book3.png",
+                            IsBestSeller = false,
+                            IsRecommended = true,
+                            OldPrice = 18m,
+                            Price = 12m,
+                            Rating = 4.7000000000000002,
+                            ReviewsCount = 95,
+                            Stock = 15,
+                            Title = "Charlotte's Web",
+                            Year = 1952
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Author = "Antoine de Saint-Exupery",
+                            CategoryId = 2,
+                            Description = "A pilot meets a boy from another planet.",
+                            ImageUrl = "images/book4.png",
+                            IsBestSeller = true,
+                            IsRecommended = false,
+                            Price = 15m,
+                            Rating = 4.7999999999999998,
+                            ReviewsCount = 420,
+                            Stock = 30,
+                            Title = "The Little Prince",
+                            Year = 1943
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Author = "E. H. Gombrich",
+                            CategoryId = 3,
+                            Description = "The classic history of art for everyone.",
+                            ImageUrl = "images/book5.png",
+                            IsBestSeller = false,
+                            IsRecommended = true,
+                            Price = 40m,
+                            Rating = 4.5,
+                            ReviewsCount = 60,
+                            Stock = 8,
+                            Title = "The Story of Art",
+                            Year = 1950
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Author = "Yuval Noah Harari",
+                            CategoryId = 4,
+                            Description = "A brief history of humankind.",
+                            ImageUrl = "images/book6.png",
+                            IsBestSeller = true,
+                            IsRecommended = false,
+                            OldPrice = 50m,
+                            Price = 35m,
+                            Rating = 4.4000000000000004,
+                            ReviewsCount = 520,
+                            Stock = 12,
+                            Title = "Sapiens",
+                            Year = 2011
+                        });
                 });
 
             modelBuilder.Entity("Book_Store_API.Models.CartItem", b =>
@@ -197,6 +298,28 @@ namespace Book_Store_API.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Categories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Business"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Kids"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Art"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "History"
+                        });
                 });
 
             modelBuilder.Entity("Book_Store_API.Models.Order", b =>
